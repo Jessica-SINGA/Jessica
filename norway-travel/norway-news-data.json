@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-09",
+    "kp": "1.0",
+    "kp_label": "平静",
+    "kp_color": "#94a3b8",
+    "forecast": [],
+    "exchange_rate": "1 NOK = 0.676 CNY / 1 NOK = 0.101 USD",
+    "news": {
+      "Google News": [
+        {
+          "title": "The Best Time To See the Northern Lights in Iceland - Guide to Iceland",
+          "desc": "<a href=\" target=\"_blank\">The Best Time To See the Northern Lights in Iceland</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Guide to Iceland</font>"
+        },
+        {
+          "title": "How To Plan A Northern Lights Trip To Norway - Forbes",
+          "desc": "<a href=\" target=\"_blank\">How To Plan A Northern Lights Trip To Norway</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>"
+        },
+        {
+          "title": "I've Seen the Northern Lights 50 Times—Here Are My 5 Top Tips for Seeing Them After the Peak Season - Travel + Leisure",
+          "desc": "<a href=\" target=\"_blank\">I've Seen the Northern Lights 50 Times—Here Are My 5 Top Tips for Seeing Them After the Peak Season</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Travel + Leisure</font>"
+        }
+      ],
+      "Google News CN": [
+        {
+          "title": "10天适合去哪？2026实测5条国内长线+3条出境路线，3200元起闭眼选+FAQ - 新浪网",
+          "desc": "<a href=\" target=\"_blank\">10天适合去哪？2026实测5条国内长线+3条出境路线，3200元起闭眼选+FAQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>"
+        },
+        {
+          "title": "不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极 - 上观新闻",
+          "desc": "<a href=\" target=\"_blank\">不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观新闻</font>"
+        }
+      ],
+      "Bing News": [
+        {
+          "title": "深蓝智库｜挪威国家旅游局市场经理冯烨：2026年1—7月中国赴挪威游客同比增长17%",
+          "desc": "8月20日，北京商报社举办2026深蓝智库出入境游沙龙。在下午出境游沙龙圆桌对话环节，挪威国家旅游局市场经理冯烨介绍，尽管挪威地处世界较北端，并非传统意义上的热门旅游目的地，但今年 ..."
+        },
+        {
+          "title": "挪威共享充电宝：峡湾极光旅游经济与高价值数字消费市场机遇",
+          "desc": "欧洲共享充电宝市场正在向旅游、商业和户外消费场景延伸。挪威拥有峡湾、极光、邮轮和冬季旅游资源，叠加高数字支付普及率，为共享充电宝提供了发展空间和盈利场景。 一、挪威共享充电宝市场分析与策略 为什么挪威是适合发展高价值旅游场景的欧洲共享充电宝市场？ 市场优势： （1）峡湾与极光旅游经济：2025年挪威外国游客商业住宿间夜达到1420万，同比增长14%。奥斯陆、卑尔根、特罗姆瑟等城市拥有邮轮、峡湾观光 ..."
+        },
+        {
+          "title": "北欧“极光游”的重构方式",
+          "desc": "绚烂而神秘的北极光，是众多游客心愿单上的“一生必看”项，吸引他们在寒冬深入北极圈，只为等待夜空被点亮的那一刻。 这个冬天，北欧极光游热度延续，游客期待的却已不只是一张极光照片。挪威、芬兰、瑞典三国旅游局近日接受中国旅游报社记者采访，分享如何以“极光+”丰富体验、以深度产品延长停留、以精细服务承接消费，让一次追光之旅成为走近北极自然与生活方式的完整旅程。 每年的10月到次年4月，是北极圈观赏极光的最 ..."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-08",
     "kp": "0.0",
     "kp_label": "平静",
@@ -3350,54 +3398,6 @@
         }
       ],
       "Bing News": [
-        {
-          "title": "斯堪的纳维亚雷达阵列将探测极光之谜",
-          "desc": "2017年拍摄的一组影像看起来很奇怪——在挪威斯瓦尔巴群岛上方苍白的冬日天空中，一道道微小的绿色光斑悬浮在极光光幕周边。这些碎片状类极光辐射跨度仅有几千米，持续时间不足一分钟。"
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-09-09",
-    "kp": "1.0",
-    "kp_label": "平静",
-    "kp_color": "#94a3b8",
-    "forecast": [],
-    "exchange_rate": "1 NOK = 0.727 CNY / 1 NOK = 0.108 USD",
-    "news": {
-      "Google News": [
-        {
-          "title": "2026 年北极光：观赏极光的最佳地点和时间 - 福斯塔夫",
-          "desc": "<a href=\" target=\"_blank\">2026 年北极光：观赏极光的最佳地点和时间</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">福斯塔夫</font>"
-        },
-        {
-          "title": "挪威 7 次北极光游轮：如何像专业人士一样观赏北极光 - TravelAwaits",
-          "desc": "<a href=\" target=\"_blank\">挪威 7 次北极光巡游：如何像专业人士一样观赏北极光</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TravelAwaits</font>"
-        },
-        {
-          "title": "北极光已经达到顶峰。以下是如何在它们消失之前看到它们。- 华盛顿邮报",
-          "desc": "<a href=\" target=\"_blank\">北极光已经达到顶峰。以下是如何在北极光消失之前看到它们。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华盛顿邮报</font>"
-        }
-      ],
-      "Google News CN": [
-        {
-          "title": "暑假最适合去的地方？2026年8月避暑路线+分龄亲子+预算实测全攻略+FAQ - 新浪网",
-          "desc": "<a href=\" target=\"_blank\">暑假最适合去的地方？2026年8月避暑路线+分龄亲子+预算实测全攻略+FAQ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>"
-        },
-        {
-          "title": "芬兰旅行跟团要多少钱？芬兰2026年极光季旅游价格参考，看完再出发 - 手机网易网",
-          "desc": "<a href=\" target=\"_blank\">芬兰旅行跟团要多少钱？芬兰2026年极光季旅游价格参考，看完再出发</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">手机网易网</font>"
-        },
-        {
-          "title": "不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极 - 上观新闻",
-          "desc": "<a href=\" target=\"_blank\">不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观新闻</font>"
-        }
-      ],
-      "Bing News": [
-        {
-          "title": "当极光初现，挪威的餐桌也开始“发光”了_com_浆果_best",
-          "desc": "秋季是“høst”，意为丰收。 传统的秋季月份是九月、十月和十一月。 日均气温降至0至10摄氏度之间。 观赏极光的机会也日益增多。 挪威人的餐桌也会在秋季变得豪华起来。 要想吃得健康，水果可万万不能少。挪威的水果和浆果拥有得天独厚的生长条件。夏日和初秋的绵长日光，让他们在采摘前能接触到充足的日照。 △时令莓果蛋糕。Benjamin A. Ward - VisitNorway.com 这些“ 超级水 ..."
-        },
         {
           "title": "斯堪的纳维亚雷达阵列将探测极光之谜",
           "desc": "2017年拍摄的一组影像看起来很奇怪——在挪威斯瓦尔巴群岛上方苍白的冬日天空中，一道道微小的绿色光斑悬浮在极光光幕周边。这些碎片状类极光辐射跨度仅有几千米，持续时间不足一分钟。"
