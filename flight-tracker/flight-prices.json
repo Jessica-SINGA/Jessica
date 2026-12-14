@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-10-14",
-    "routes": [
-      {
-        "airline": "海航 · 北京转",
-        "baseFare": 4750,
-        "tax": 990,
-        "price": 5740,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+Hainan"
-      },
-      {
-        "airline": "国航 · 北京转",
-        "baseFare": 7680,
-        "tax": 1030,
-        "price": 8710,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+AirChina"
-      },
-      {
-        "airline": "汉莎 · 法兰克福转",
-        "baseFare": 9060,
-        "tax": 1750,
-        "price": 10810,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+FRA+Lufthansa"
-      }
-    ],
-    "recommendation": "urgent",
-    "note": "临近出发，赶紧购买",
-    "cheapest": "海航 · 北京转 ¥5,740",
-    "days_left": -19
-  },
-  {
     "date": "2026-10-15",
     "routes": [
       {
@@ -1978,5 +1945,38 @@
     "note": "临近出发，赶紧购买",
     "cheapest": "海航 · 北京转 ¥6,880",
     "days_left": -79
+  },
+  {
+    "date": "2026-12-14",
+    "routes": [
+      {
+        "airline": "海航 · 北京转",
+        "baseFare": 5080,
+        "tax": 990,
+        "price": 6070,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+Hainan"
+      },
+      {
+        "airline": "国航 · 北京转",
+        "baseFare": 7330,
+        "tax": 1030,
+        "price": 8360,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+AirChina"
+      },
+      {
+        "airline": "汉莎 · 法兰克福转",
+        "baseFare": 8910,
+        "tax": 1750,
+        "price": 10660,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+FRA+Lufthansa"
+      }
+    ],
+    "recommendation": "urgent",
+    "note": "临近出发，赶紧购买",
+    "cheapest": "海航 · 北京转 ¥6,070",
+    "days_left": -80
   }
 ]
