@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-10-20",
-    "routes": [
-      {
-        "airline": "海航 · 北京转",
-        "baseFare": 5190,
-        "tax": 990,
-        "price": 6180,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+Hainan"
-      },
-      {
-        "airline": "国航 · 北京转",
-        "baseFare": 6920,
-        "tax": 1030,
-        "price": 7950,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+AirChina"
-      },
-      {
-        "airline": "汉莎 · 法兰克福转",
-        "baseFare": 7870,
-        "tax": 1750,
-        "price": 9620,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+FRA+Lufthansa"
-      }
-    ],
-    "recommendation": "urgent",
-    "note": "临近出发，赶紧购买",
-    "cheapest": "海航 · 北京转 ¥6,180",
-    "days_left": -25
-  },
-  {
     "date": "2026-10-21",
     "routes": [
       {
@@ -1978,5 +1945,38 @@
     "note": "临近出发，赶紧购买",
     "cheapest": "海航 · 北京转 ¥6,340",
     "days_left": -85
+  },
+  {
+    "date": "2026-12-20",
+    "routes": [
+      {
+        "airline": "海航 · 北京转",
+        "baseFare": 6080,
+        "tax": 990,
+        "price": 7070,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+Hainan"
+      },
+      {
+        "airline": "国航 · 北京转",
+        "baseFare": 6590,
+        "tax": 1030,
+        "price": 7620,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+AirChina"
+      },
+      {
+        "airline": "汉莎 · 法兰克福转",
+        "baseFare": 8060,
+        "tax": 1750,
+        "price": 9810,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+FRA+Lufthansa"
+      }
+    ],
+    "recommendation": "urgent",
+    "note": "临近出发，赶紧购买",
+    "cheapest": "海航 · 北京转 ¥7,070",
+    "days_left": -86
   }
 ]
