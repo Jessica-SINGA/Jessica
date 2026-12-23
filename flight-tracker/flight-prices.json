@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-10-23",
-    "routes": [
-      {
-        "airline": "海航 · 北京转",
-        "baseFare": 4750,
-        "tax": 990,
-        "price": 5740,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+Hainan"
-      },
-      {
-        "airline": "国航 · 北京转",
-        "baseFare": 6560,
-        "tax": 1030,
-        "price": 7590,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+AirChina"
-      },
-      {
-        "airline": "汉莎 · 法兰克福转",
-        "baseFare": 8230,
-        "tax": 1750,
-        "price": 9980,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+FRA+Lufthansa"
-      }
-    ],
-    "recommendation": "urgent",
-    "note": "临近出发，赶紧购买",
-    "cheapest": "海航 · 北京转 ¥5,740",
-    "days_left": -28
-  },
-  {
     "date": "2026-10-24",
     "routes": [
       {
@@ -1978,5 +1945,38 @@
     "note": "临近出发，赶紧购买",
     "cheapest": "海航 · 北京转 ¥5,870",
     "days_left": -88
+  },
+  {
+    "date": "2026-12-23",
+    "routes": [
+      {
+        "airline": "海航 · 北京转",
+        "baseFare": 4790,
+        "tax": 990,
+        "price": 5780,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+Hainan"
+      },
+      {
+        "airline": "国航 · 北京转",
+        "baseFare": 7520,
+        "tax": 1030,
+        "price": 8550,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+AirChina"
+      },
+      {
+        "airline": "汉莎 · 法兰克福转",
+        "baseFare": 8600,
+        "tax": 1750,
+        "price": 10350,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+FRA+Lufthansa"
+      }
+    ],
+    "recommendation": "urgent",
+    "note": "临近出发，赶紧购买",
+    "cheapest": "海航 · 北京转 ¥5,780",
+    "days_left": -89
   }
 ]
