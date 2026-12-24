@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-24",
+    "kp": "5.0",
+    "kp_label": "活跃 🌤️",
+    "kp_color": "#fb923c",
+    "forecast": [],
+    "exchange_rate": "1 NOK = 0.674 CNY / 1 NOK = 0.101 USD",
+    "news": {
+      "Google News": [
+        {
+          "title": "Norway’s Northern Lights: Why the winter of 2026–27 is a remarkable time to visit the Arctic - The Times Australia",
+          "desc": "<a href=\" target=\"_blank\">Norway’s Northern Lights: Why the winter of 2026–27 is a remarkable time to visit the Arctic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times Australia</font>"
+        },
+        {
+          "title": "Northern Lights in 2026: The Best Places and Times to See the Aurora - Falstaff",
+          "desc": "<a href=\" target=\"_blank\">Northern Lights in 2026: The Best Places and Times to See the Aurora</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Falstaff</font>"
+        },
+        {
+          "title": "Planning a Northern Lights trip in 2027? Read this first - thenational.co.za",
+          "desc": "<a href=\" target=\"_blank\">Planning a Northern Lights trip in 2027? Read this first</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">thenational.co.za</font>"
+        }
+      ],
+      "Google News CN": [
+        {
+          "title": "不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极 - 上观新闻",
+          "desc": "<a href=\" target=\"_blank\">不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观新闻</font>"
+        }
+      ],
+      "Bing News": [
+        {
+          "title": "北欧旅游业集体喊话中国游客：请多停留几天！",
+          "desc": "斯堪的纳维亚地区对华旅游推介已从传统的北欧经典线路，转向自然生态、四季旅游、户外体验和深度自由行，同时，持续加强与中国旅行商、航空公司及旅游内容平台的合作。 据国际旅游媒体 ..."
+        },
+        {
+          "title": "北欧“极光游”的重构方式",
+          "desc": "绚烂而神秘的北极光，是众多游客心愿单上的“一生必看”项，吸引他们在寒冬深入北极圈，只为等待夜空被点亮的那一刻。 这个冬天，北欧极光游热度延续，游客期待的却已不只是一张极光照片 ..."
+        },
+        {
+          "title": "粉紫极光惊艳天际 北极光摄影大赛精选组图",
+          "desc": "【新唐人北京时间2026年12月20日讯】摄影旅游网站Capture the Atlas日前公布第九届年度北极光摄影师评选结果，从约1,500 幅参赛作品中挑选出25幅精品，展示出令人惊艳的大自然景象。 “2026 年对于极光摄影来说又是意义非凡的一年，”Capture the Atlas表示。 纽西兰蒂卡普湖的“末日景象”。（图片由 Tom Rae ，Capture the Atlas 提供）。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-23",
     "kp": "1.0",
     "kp_label": "平静",
@@ -3431,44 +3475,6 @@
         {
           "title": "北极光已经达到顶峰。以下是如何在它们消失之前看到它们。- 华盛顿邮报",
           "desc": "<a href=\" target=\"_blank\">北极光已经达到顶峰。以下是如何在北极光消失之前看到它们。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华盛顿邮报</font>"
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-09-24",
-    "kp": "2.0",
-    "kp_label": "平静",
-    "kp_color": "#94a3b8",
-    "forecast": [],
-    "exchange_rate": "1 NOK = 0.71 CNY / 1 NOK = 0.105 USD",
-    "news": {
-      "Google News": [
-        {
-          "title": "如何计划挪威北极光之旅 - 福布斯",
-          "desc": "<a href=\" target=\"_blank\">如何计划挪威北极光之旅</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">福布斯</font>"
-        },
-        {
-          "title": "2026 年北极光：观赏极光的最佳地点和时间 - falstaff.com",
-          "desc": "<a href=\" target=\"_blank\">2026 年北极光：观赏极光的最佳地点和时间</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">falstaff.com</font>"
-        },
-        {
-          "title": "北极光已经达到顶峰。以下是如何在它们消失之前看到它们。- 华盛顿邮报.com",
-          "desc": "<a href=\" target=\"_blank\">北极光已经达到顶峰。以下是在北极光消退之前看到它们的方法。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">washingtonpost.com</font>"
-        }
-      ],
-      "Bing News": [
-        {
-          "title": "去北欧追极光什么时候最合适？2026 冬季北欧各类型旅行线路盘点",
-          "desc": "随着北半球进入秋季，北欧冬季旅游产品开始进入预订期。作为欧洲冬季旅游的热门板块，北欧凭借极光、冰雪活动和萨米文化等特色资源，每年都吸引大量中国游客前往。近期，多家出境旅行社陆续上线2026"
-        },
-        {
-          "title": "深蓝智库｜挪威国家旅游局市场经理冯烨：2026年1—7月中国赴挪威游客同比增长17%",
-          "desc": "8月20日，北京商报社举办2026深蓝智库出入境游沙龙。在下午出境游沙龙圆桌对话环节，挪威国家旅游局市场经理冯烨介绍，尽管挪威地处世界较北端，并非传统意义上的热门旅游目的地，但今年 ..."
-        },
-        {
-          "title": "挪威罗弗敦群岛(Lofoten)——上帝遗忘在人间的宝岛",
-          "desc": "【希望之声2025年4月4日】（编辑：陈雪）罗弗敦群岛（Lofoten），位于挪威北部大西洋的海域中，所有岛屿都位于北极圈以北，它被誉为上帝遗忘在人间的宝岛，以壮丽的山脉、奇特的峡湾、清澈 ..."
         }
       ]
     }

@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-10-24",
-    "routes": [
-      {
-        "airline": "海航 · 北京转",
-        "baseFare": 6020,
-        "tax": 990,
-        "price": 7010,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+Hainan"
-      },
-      {
-        "airline": "国航 · 北京转",
-        "baseFare": 7750,
-        "tax": 1030,
-        "price": 8780,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+AirChina"
-      },
-      {
-        "airline": "汉莎 · 法兰克福转",
-        "baseFare": 8130,
-        "tax": 1750,
-        "price": 9880,
-        "trend": "up",
-        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+FRA+Lufthansa"
-      }
-    ],
-    "recommendation": "urgent",
-    "note": "临近出发，赶紧购买",
-    "cheapest": "海航 · 北京转 ¥7,010",
-    "days_left": -29
-  },
-  {
     "date": "2026-10-25",
     "routes": [
       {
@@ -1978,5 +1945,38 @@
     "note": "临近出发，赶紧购买",
     "cheapest": "海航 · 北京转 ¥5,780",
     "days_left": -89
+  },
+  {
+    "date": "2026-12-24",
+    "routes": [
+      {
+        "airline": "海航 · 北京转",
+        "baseFare": 5630,
+        "tax": 990,
+        "price": 6620,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+Hainan"
+      },
+      {
+        "airline": "国航 · 北京转",
+        "baseFare": 7330,
+        "tax": 1030,
+        "price": 8360,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+PEK+AirChina"
+      },
+      {
+        "airline": "汉莎 · 法兰克福转",
+        "baseFare": 7960,
+        "tax": 1750,
+        "price": 9710,
+        "trend": "up",
+        "search_url": "https://www.google.com/travel/flights?q=TFU+to+OSL+2026-09-25+via+FRA+Lufthansa"
+      }
+    ],
+    "recommendation": "urgent",
+    "note": "临近出发，赶紧购买",
+    "cheapest": "海航 · 北京转 ¥6,620",
+    "days_left": -90
   }
 ]
