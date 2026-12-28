@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-28",
+    "kp": "0.0",
+    "kp_label": "平静",
+    "kp_color": "#94a3b8",
+    "forecast": [],
+    "exchange_rate": "1 NOK = 0.674 CNY / 1 NOK = 0.1 USD",
+    "news": {
+      "Google News": [
+        {
+          "title": "Northern Lights Photographer of the Year Winners Reveal Stunning Auroras in Unexpected Places - My Modern Met",
+          "desc": "<a href=\" target=\"_blank\">Northern Lights Photographer of the Year Winners Reveal Stunning Auroras in Unexpected Places</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">My Modern Met</font>"
+        },
+        {
+          "title": "The Best Time To See the Northern Lights in Iceland - Guide to Iceland",
+          "desc": "<a href=\" target=\"_blank\">The Best Time To See the Northern Lights in Iceland</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Guide to Iceland</font>"
+        },
+        {
+          "title": "Northern Lights in 2026: The Best Places and Times to See the Aurora - Falstaff",
+          "desc": "<a href=\" target=\"_blank\">Northern Lights in 2026: The Best Places and Times to See the Aurora</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Falstaff</font>"
+        }
+      ],
+      "Google News CN": [
+        {
+          "title": "不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极 - 上观",
+          "desc": "<a href=\" target=\"_blank\">不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观</font>"
+        }
+      ],
+      "Bing News": [
+        {
+          "title": "北欧“极光游”的重构方式",
+          "desc": "绚烂而神秘的北极光，是众多游客心愿单上的“一生必看”项，吸引他们在寒冬深入北极圈，只为等待夜空被点亮的那一刻。 这个冬天，北欧极光游热度延续，游客期待的却已不只是一张极光照片 ..."
+        },
+        {
+          "title": "2027年春节出境游前瞻：北欧极光等稀缺产品走俏，游客提前近四个月“锁位”",
+          "desc": "距离2027年春节9天长假尚有两个月有余，出境游市场已提前“开跑”。11月26日，北京商报记者从多家旅行社获悉，2027年春节长线出境游报名周期明显前置，部分旅行社的首个订单早在2026年10月便 ..."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-27",
     "kp": "1.0",
     "kp_label": "平静",
@@ -3483,30 +3523,6 @@
         {
           "title": "挪威罗弗敦群岛(Lofoten)——上帝遗忘在人间的宝岛",
           "desc": "【希望之声2025年4月4日】（编辑：陈雪）罗弗敦群岛（Lofoten），位于挪威北部大西洋的海域中，所有岛屿都位于北极圈以北，它被誉为上帝遗忘在人间的宝岛，以壮丽的山脉、奇特的峡湾、清澈 ..."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-09-28",
-    "kp": "0.0",
-    "kp_label": "平静",
-    "kp_color": "#94a3b8",
-    "forecast": [],
-    "exchange_rate": "1 NOK = 0.708 CNY / 1 NOK = 0.105 USD",
-    "news": {
-      "Google News": [
-        {
-          "title": "如何计划挪威北极光之旅 - 福布斯",
-          "desc": "<a href=\" target=\"_blank\">如何计划挪威北极光之旅</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">福布斯</font>"
-        },
-        {
-          "title": "2026 年北极光：观赏极光的最佳地点和时间 - 福斯塔夫",
-          "desc": "<a href=\" target=\"_blank\">2026 年北极光：观赏极光的最佳地点和时间</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">福斯塔夫</font>"
-        },
-        {
-          "title": "我已经看过 50 次北极光了——以下是我在旺季之后观赏北极光的 5 个重要秘诀 - 旅行 + 休闲",
-          "desc": "<a href=\" target=\"_blank\">我已经看过北极光 50 次了——以下是我在旺季后观赏北极光的 5 个重要秘诀</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">旅行 + 休闲</font>"
         }
       ]
     }
