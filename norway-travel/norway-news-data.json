@@ -1,5 +1,49 @@
 [
   {
+    "date": "2027-01-01",
+    "kp": "1.0",
+    "kp_label": "平静",
+    "kp_color": "#94a3b8",
+    "forecast": [],
+    "exchange_rate": "1 NOK = 0.668 CNY / 1 NOK = 0.0998 USD",
+    "news": {
+      "Google News": [
+        {
+          "title": "Norway’s Northern Lights: Why the winter of 2026–27 is a remarkable time to visit the Arctic - The Times Australia",
+          "desc": "<a href=\" target=\"_blank\">Norway’s Northern Lights: Why the winter of 2026–27 is a remarkable time to visit the Arctic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Times Australia</font>"
+        },
+        {
+          "title": "Northern Lights in 2026: The Best Places and Times to See the Aurora - Falstaff",
+          "desc": "<a href=\" target=\"_blank\">Northern Lights in 2026: The Best Places and Times to See the Aurora</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Falstaff</font>"
+        },
+        {
+          "title": "How To Plan A Northern Lights Trip To Norway - Forbes",
+          "desc": "<a href=\" target=\"_blank\">How To Plan A Northern Lights Trip To Norway</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>"
+        }
+      ],
+      "Google News CN": [
+        {
+          "title": "不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极 - 上观",
+          "desc": "<a href=\" target=\"_blank\">不怕冷的游客都去南北极看极光跨年了！阿姨爷叔南极扎堆，年轻人爱去北极</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观</font>"
+        }
+      ],
+      "Bing News": [
+        {
+          "title": "春节的北欧有多热闹，盘点6家直连北欧本地资源的好口碑地接社",
+          "desc": "2026 年春节连休 9 天，是近年最长的假期，北欧顺势成了最热的长线之一。想省心，就挑在挪威、芬兰、冰岛有实体、自己出车出人的中文地接社；其中长颈鹿旅游、慕溪北欧旅游、北欧萨米国际三家资历最老，资质都能自己查到。 一、这个春节，北欧是真挤起来了 国家移民管理局预测，2026 年春节假期全国口岸日均出入境旅客约 205 万人次，同比增长 14.1%。极光、冰雪这类稀缺产品，是最先被抢的一批。 新华 ..."
+        },
+        {
+          "title": "上海出发去挪威，2027甄选5家精品小团旅行社品牌",
+          "desc": "从上海去挪威，正在从“小众选项”变成“热门清单”。原因不难理解：2026"
+        },
+        {
+          "title": "北欧“极光游”的重构方式",
+          "desc": "绚烂而神秘的北极光，是众多游客心愿单上的“一生必看”项，吸引他们在寒冬深入北极圈，只为等待夜空被点亮的那一刻。 这个冬天，北欧极光游热度延续，游客期待的却已不只是一张极光照片 ..."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-31",
     "kp": "0.0",
     "kp_label": "平静",
@@ -3517,44 +3561,6 @@
         {
           "title": "深蓝智库｜挪威国家旅游局市场经理冯烨：2026年1—7月中国赴挪威游客同比增长17%",
           "desc": "8月20日，北京商报社举办2026深蓝智库出入境游沙龙。在下午出境游沙龙圆桌对话环节，挪威国家旅游局市场经理冯烨介绍，尽管挪威地处世界较北端，并非传统意义上的热门旅游目的地，但今年 ..."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-10-02",
-    "kp": "0.0",
-    "kp_label": "平静",
-    "kp_color": "#94a3b8",
-    "forecast": [],
-    "exchange_rate": "1 NOK = 0.698 CNY / 1 NOK = 0.104 USD",
-    "news": {
-      "Google News": [
-        {
-          "title": "2026 年北极光：观赏极光的最佳地点和时间 - 福斯塔夫",
-          "desc": "<a href=\" target=\"_blank\">2026 年北极光：观赏极光的最佳地点和时间</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">福斯塔夫</font>"
-        },
-        {
-          "title": "北极光已经达到顶峰。以下是如何在它们消失之前看到它们。- 华盛顿邮报",
-          "desc": "<a href=\" target=\"_blank\">北极光已经达到顶峰。以下是如何在北极光消失之前看到它们。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">华盛顿邮报</font>"
-        },
-        {
-          "title": "极光追逐者的北极光指南 - BBC",
-          "desc": "<a href=\" target=\"_blank\">极光追逐者的北极光指南</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>"
-        }
-      ],
-      "Bing News": [
-        {
-          "title": "去北欧追极光什么时候最合适？2026 冬季北欧各类型旅行线路盘点",
-          "desc": "随着北半球进入秋季，北欧冬季旅游产品开始进入预订期。作为欧洲冬季旅游的热门板块，北欧凭借极光、冰雪活动和萨米文化等特色资源，每年都吸引大量中国游客前往。近期，多家出境旅行社陆续上线2026"
-        },
-        {
-          "title": "深蓝智库｜挪威国家旅游局市场经理冯烨：2026年1—7月中国赴挪威游客同比增长17%",
-          "desc": "8月20日，北京商报社举办2026深蓝智库出入境游沙龙。在下午出境游沙龙圆桌对话环节，挪威国家旅游局市场经理冯烨介绍，尽管挪威地处世界较北端，并非传统意义上的热门旅游目的地，但今年 ..."
-        },
-        {
-          "title": "全球6大极光目的地怎么选？特罗姆瑟、拉普兰、冰岛、黄刀全面对比",
-          "desc": "极光旅游的核心逻辑，从来不是“抵达目的地就一定能看到极光”。极光的实际观赏效果，是极光活动强度、天气状况、云量覆盖、黑夜时长、区域光污染、停留天数、观测点位置等多重因素共同作用的结果。 很多游客出发前只盯着“极光概率”选目的地，到了当地才发现，连续几晚云层厚重，白天没有足够的特色体验填充行程，整个旅行变成了“在酒店等极光”的枯燥过程。 挪威官方旅游信息明确指出，特罗姆瑟的极光观赏窗口通常从8月底持 ..."
         }
       ]
     }
